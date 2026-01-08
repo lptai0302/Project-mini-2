@@ -8,3 +8,12 @@
         display: none;
     }
 }
+
+/*Section-one*/
+@media screen and (max-width: 991.98px) {
+    .section-two .container .container-box {
+    margin-top: 0;
+}
+}
+
+/*END---Section-one*/
