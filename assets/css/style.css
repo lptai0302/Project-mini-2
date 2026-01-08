@@ -55,6 +55,9 @@
 .header .container .main-nav .inner-content li a:active {
     color: var(--button-color-1);
 }
+.header .inner-icon-mobi {
+    display: none;
+}
 /*----------------------END-HEADER---------------------------*/
 
 /*------------------------SECTION-ONE--------------------*/
