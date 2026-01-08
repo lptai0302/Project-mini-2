@@ -63,7 +63,9 @@
     height: 100vh;
     background-size: cover;
     background-position: center;
-    padding-top: 185px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .section-one .container .main-content {
     text-align: center;
